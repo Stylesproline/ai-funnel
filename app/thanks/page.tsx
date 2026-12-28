@@ -113,7 +113,7 @@ export default function ThanksPage() {
           {[
             { icon: '⚡', title: 'Мгновенный авто-доступ', desc: 'Выдача материалов сразу после оплаты' },
             { icon: '🛡️', title: 'Официальный счет ЕРИП', desc: 'Безопасный платеж через E-POS' },
-            { icon: '🎁', title: 'Фиксированная цена', desc: '59,90 BYN вместо 159 BYN' }
+            { icon: '🎁', title: 'Фиксированная цена', desc: '49,90 BYN вместо 159 BYN' }
           ].map((item, idx) => (
             <div 
               key={idx}
