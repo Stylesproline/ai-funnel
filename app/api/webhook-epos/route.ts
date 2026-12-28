@@ -13,7 +13,7 @@ export async function POST(request: NextRequest) {
 
     let invoiceNo = '';
     let accountNo = '';
-    let amount = '59.90';
+    let amount = '49.90';
 
     if (contentType.includes('application/x-www-form-urlencoded')) {
       const formData = await request.formData();
