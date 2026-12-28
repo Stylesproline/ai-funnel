@@ -13,7 +13,7 @@ export default function SuccessDownloadPage() {
       if (window.fbq) {
         // @ts-ignore
         window.fbq('track', 'Purchase', {
-          value: 59.90,
+          value: 49.90,
           currency: 'BYN',
           content_name: 'Комплект ИИ-Маркетолог'
         });
