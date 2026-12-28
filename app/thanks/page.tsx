@@ -20,7 +20,7 @@ export async function createExpressPayEripInvoice(formData: { name: string; phon
 
     const apiParams = {
       AccountNo: 'tel_' + cleanPhone,
-      Amount: '59,90',
+      Amount: '49,90',
       Currency: '933',
       Info: 'Комплект ИИ-Маркетолог: 300+ промптов и сценариев',
       Surname: formData.name || 'Покупатель',
